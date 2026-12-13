@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  padding: 1rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#wrapper {
+  border: 2px solid black;
+  border-radius: 20px;
+  padding: 1rem 1rem 2rem;
+}
+
+#main-title {
+  text-align: center;
+  font-size: 2rem;
+}
+
+#title-description {
+  font-size: 1.2rem;
+  text-align: center;
+  color: gray;
+  margin: 0.5rem 0 2rem;
+}
+
+#changelog-section {
+  display: flex;
+  justify-content: center;
+}
+
+#changelog-list {
+  list-style: none;
+  padding: 0;
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  padding: 1rem 0;
+}
+
+.date {
+  border-right: 2px solid black;
+  text-align: right;
+  color: gray;
+  padding-right: 1.2rem;
+}
+
+.entry-title {
+  font-size: 1rem;
+  font-weight: normal;
+  padding-left: 1rem;
+}
+
+#full-changelog-btn-wrapper {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+#full-changelog-btn {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  background-color: black;
+  border-radius: 10px;
+  padding: 1rem 2rem;
+}
+
+#full-changelog-btn:hover {
+  background-color: rgb(0 0 0 / 0.8);
+}
+
+#full-changelog-btn:focus-visible {
+  background-color: rgb(0 0 0 / 0.8);
+}
+
+@media screen and (max-width: 480px) {
+  .entry {
+    grid-template-columns: 1fr;
+  }
+
+  .date {
+    text-align: left;
+    border-right: none;
+  }
+
+  .entry-title {
+    padding-left: 0;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  #wrapper {
+    max-width: 40%;
+    margin: auto;
+  }
+}
